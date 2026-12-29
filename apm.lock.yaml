@@ -1,0 +1,115 @@
+lockfile_version: '4'
+apm_version: 1.0.2
+manifest_targets: []
+dependencies:
+- repo_url: _local/cicd.agent.md
+  name: cicd.agent.md
+  version: 1.0.0
+  package_type: apm_package
+  source: local
+  local_path: ./agents/pup/cicd.agent.md
+  content_hash: sha256:acc91fde92a147b6271cf2622a53a291ee2b5f6721cdd369a0f5e9700e1585c4
+- repo_url: _local/gh-pr-review
+  name: gh-pr-review
+  version: unknown
+  package_type: claude_skill
+  source: local
+  local_path: ./skills/gh-pr-review
+  content_hash: sha256:ebacac40b3a444fc23924e9826e9168acf74914ac8187d76fb048977aa0bc1a2
+- repo_url: _local/logs.agent.md
+  name: logs.agent.md
+  version: 1.0.0
+  package_type: apm_package
+  source: local
+  local_path: ./agents/pup/logs.agent.md
+  content_hash: sha256:515342eb058c95eb6f3dd39675a179624b04fa8d158ab5ff87e527f5af2dae5c
+- repo_url: _local/traces.agent.md
+  name: traces.agent.md
+  version: 1.0.0
+  package_type: apm_package
+  source: local
+  local_path: ./agents/pup/traces.agent.md
+  content_hash: sha256:f8b2626fe2eab53ac005122ac8f0553d7e2a1b7347c482e88355e58b57d67869
+- repo_url: _local/usage-metering.agent.md
+  name: usage-metering.agent.md
+  version: 1.0.0
+  package_type: apm_package
+  source: local
+  local_path: ./agents/pup/usage-metering.agent.md
+  content_hash: sha256:177c28e292e5cd9503dac063d7fdfc63c1f7fbb58f4cf80afdfa6c08793733aa
+- repo_url: datadog/pup
+  materialization_repo_url: DataDog/pup
+  name: dd-apm
+  host: github.com
+  resolved_commit: 8d2208009814078ea62248d8463df1f725123a70
+  resolved_ref: v3.4.0
+  version: unknown
+  virtual_path: skills/dd-apm
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:206f0e55033829714f147ad20198bf4195a6aa49c5ed64f7879c18c530bccb26
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- repo_url: datadog/pup
+  materialization_repo_url: DataDog/pup
+  name: dd-docs
+  host: github.com
+  resolved_commit: 8d2208009814078ea62248d8463df1f725123a70
+  resolved_ref: v3.4.0
+  version: unknown
+  virtual_path: skills/dd-docs
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:46ad37fa21b3dfcc250f048ed9a2a2108e5bf02d9dc2d3be646202c6816796b5
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- repo_url: datadog/pup
+  materialization_repo_url: DataDog/pup
+  name: dd-logs
+  host: github.com
+  resolved_commit: 8d2208009814078ea62248d8463df1f725123a70
+  resolved_ref: v3.4.0
+  version: unknown
+  virtual_path: skills/dd-logs
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:f608cdf9e579d02c2a0a69ef77ed33ee07017d5b6a2a8db53c9aafb7ee38b204
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- repo_url: datadog/pup
+  materialization_repo_url: DataDog/pup
+  name: dd-pup
+  host: github.com
+  resolved_commit: 8d2208009814078ea62248d8463df1f725123a70
+  resolved_ref: v3.4.0
+  version: unknown
+  virtual_path: skills/dd-pup
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:bca012d8497af650bf0d7adff9dcad544205bb18abe6ed8420ec660e9f5cb43e
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- repo_url: datadog/pup
+  materialization_repo_url: DataDog/pup
+  name: dd-triage-flaky-test
+  host: github.com
+  resolved_commit: 8d2208009814078ea62248d8463df1f725123a70
+  resolved_ref: v3.4.0
+  version: unknown
+  virtual_path: skills/dd-triage-flaky-test
+  is_virtual: true
+  package_type: claude_skill
+  content_hash: sha256:0bac9fa4b7cd138f0107008fc1b30c2bce48ef2a9c7afd6df09d6f84fc4cbe74
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+deployments: []

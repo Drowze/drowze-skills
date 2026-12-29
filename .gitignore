@@ -1,0 +1,10 @@
+# APM dependencies
+apm_modules/
+
+# Generated files (from `apm install`)
+.agents/
+.claude/
+.gemini/
+.github/agents/
+.github/copilot/settings.json
+.opencode/

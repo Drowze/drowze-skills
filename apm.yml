@@ -1,0 +1,19 @@
+name: drowze-skills
+version: 0.0.1
+description: APM project for drowze-skills
+author: Drowze
+dependencies:
+  apm:
+    - ./agents/pup/cicd.agent.md
+    - ./agents/pup/traces.agent.md
+    - ./agents/pup/usage-metering.agent.md
+    - ./agents/pup/logs.agent.md
+    - ./skills/gh-pr-review
+    - DataDog/pup/skills/dd-apm#v3.4.0
+    - DataDog/pup/skills/dd-docs#v3.4.0
+    - DataDog/pup/skills/dd-logs#v3.4.0
+    - DataDog/pup/skills/dd-pup#v3.4.0
+    - DataDog/pup/skills/dd-triage-flaky-test#v3.4.0
+  mcp: []
+includes: auto
+scripts: {}
