@@ -8,3 +8,8 @@ apm_modules/
 .github/agents/
 .github/copilot/settings.json
 .opencode/
+
+# Generated files from deployment
+previous/
+deployment-receipts/
+.apm-lifecycle.lock

@@ -1,42 +1,157 @@
 lockfile_version: '4'
 apm_version: 1.0.2
-manifest_targets: []
+manifest_targets:
+- copilot
+- gemini
+- opencode
 dependencies:
 - repo_url: _local/cicd.agent.md
   name: cicd.agent.md
   version: 1.0.0
   package_type: apm_package
+  deployed_files:
+  - .config/opencode/agents/cicd.md
+  - .copilot/agents/cicd.agent.md
+  - .gemini/agents/cicd.md
+  deployed_file_hashes:
+    .config/opencode/agents/cicd.md: sha256:a38dacdddefc3abf078acd391131b242f571fb26912fe321aa99cc82dda32f85
+    .copilot/agents/cicd.agent.md: sha256:a38dacdddefc3abf078acd391131b242f571fb26912fe321aa99cc82dda32f85
+    .gemini/agents/cicd.md: sha256:f5d9e42bf3de2b1b2b3a63e2d92990254263d59e41302e9b09551fc1773c6956
   source: local
-  local_path: ./agents/pup/cicd.agent.md
+  local_path: ~/workspace/drowze-skills/agents/pup/cicd.agent.md
   content_hash: sha256:acc91fde92a147b6271cf2622a53a291ee2b5f6721cdd369a0f5e9700e1585c4
 - repo_url: _local/gh-pr-review
   name: gh-pr-review
   version: unknown
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/gh-pr-review
+  - .agents/skills/gh-pr-review/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/gh-pr-review/SKILL.md: sha256:5cb4e49425aca55a7c2570ea5287f6c82f49a702baf699aea3784be84cd8ff16
   source: local
-  local_path: ./skills/gh-pr-review
+  local_path: ~/workspace/drowze-skills/skills/gh-pr-review
   content_hash: sha256:ebacac40b3a444fc23924e9826e9168acf74914ac8187d76fb048977aa0bc1a2
 - repo_url: _local/logs.agent.md
   name: logs.agent.md
   version: 1.0.0
   package_type: apm_package
+  deployed_files:
+  - .config/opencode/agents/logs.md
+  - .copilot/agents/logs.agent.md
+  - .gemini/agents/logs.md
+  deployed_file_hashes:
+    .config/opencode/agents/logs.md: sha256:7926391582045d6027917d05d6eb5dffa1f0a5d5f395f562425120312bc466f4
+    .copilot/agents/logs.agent.md: sha256:7926391582045d6027917d05d6eb5dffa1f0a5d5f395f562425120312bc466f4
+    .gemini/agents/logs.md: sha256:fd93caafd607e6a40cfe3cad99a1e22e5bac9fc9f4969b6ea5857c19fea7235a
   source: local
-  local_path: ./agents/pup/logs.agent.md
+  local_path: ~/workspace/drowze-skills/agents/pup/logs.agent.md
   content_hash: sha256:515342eb058c95eb6f3dd39675a179624b04fa8d158ab5ff87e527f5af2dae5c
+- repo_url: _local/ticket-scope-review
+  name: ticket-scope-review
+  version: unknown
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/ticket-scope-review
+  - .agents/skills/ticket-scope-review/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/ticket-scope-review/SKILL.md: sha256:c2c4244a1c1e540c908f53ce93e2ef7e263c9b56b0a41a624aeec844af8abe09
+  source: local
+  local_path: ~/workspace/drowze-skills/skills/ticket-scope-review
+  content_hash: sha256:ed461232793d92cfd1fe1f9f4777c987d54ea712d8079333ae0b22a13e6a1bdb
 - repo_url: _local/traces.agent.md
   name: traces.agent.md
   version: 1.0.0
   package_type: apm_package
+  deployed_files:
+  - .config/opencode/agents/traces.md
+  - .copilot/agents/traces.agent.md
+  - .gemini/agents/traces.md
+  deployed_file_hashes:
+    .config/opencode/agents/traces.md: sha256:679101eee983bda48d39bee6fe7f4f03f966c7ba33d899ae9f8b40f0b7bf20fa
+    .copilot/agents/traces.agent.md: sha256:679101eee983bda48d39bee6fe7f4f03f966c7ba33d899ae9f8b40f0b7bf20fa
+    .gemini/agents/traces.md: sha256:8cb41af17c83ab41bf2ba7cb9b6702012ee23203f6ff8aa03ccd3ffb04e428ae
   source: local
-  local_path: ./agents/pup/traces.agent.md
+  local_path: ~/workspace/drowze-skills/agents/pup/traces.agent.md
   content_hash: sha256:f8b2626fe2eab53ac005122ac8f0553d7e2a1b7347c482e88355e58b57d67869
 - repo_url: _local/usage-metering.agent.md
   name: usage-metering.agent.md
   version: 1.0.0
   package_type: apm_package
+  deployed_files:
+  - .config/opencode/agents/usage-metering.md
+  - .copilot/agents/usage-metering.agent.md
+  - .gemini/agents/usage-metering.md
+  deployed_file_hashes:
+    .config/opencode/agents/usage-metering.md: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
+    .copilot/agents/usage-metering.agent.md: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
+    .gemini/agents/usage-metering.md: sha256:5ce6c770726918b65b4167ca9a1b2101c37dbc12c640fcc4a5526436526d671e
   source: local
-  local_path: ./agents/pup/usage-metering.agent.md
+  local_path: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   content_hash: sha256:177c28e292e5cd9503dac063d7fdfc63c1f7fbb58f4cf80afdfa6c08793733aa
+- repo_url: cli/cli
+  name: gh
+  host: github.com
+  resolved_commit: 2f28d66fec4786d7e0fe6e549407932b73435b81
+  resolved_ref: v2.108.0
+  version: unknown
+  virtual_path: skills/gh
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/gh
+  - .agents/skills/gh/LICENSE
+  - .agents/skills/gh/SKILL.md
+  - .agents/skills/gh/references/attachments.md
+  - .agents/skills/gh/references/auth.md
+  - .agents/skills/gh/references/discussions.md
+  - .agents/skills/gh/references/events.md
+  - .agents/skills/gh/references/issue-artifacts.md
+  - .agents/skills/gh/references/issue-relationships.md
+  - .agents/skills/gh/references/other-notes.md
+  - .agents/skills/gh/references/output-and-api.md
+  - .agents/skills/gh/references/reading-files.md
+  - .agents/skills/gh/references/search.md
+  deployed_file_hashes:
+    .agents/skills/gh/LICENSE: sha256:6da4adc42392c8485e40b4251c7e332fc3352df1947c9ffade71dd60b14a7a4f
+    .agents/skills/gh/SKILL.md: sha256:91de1ff8e86fa6e991501adae113415219bcdf889f4818f4c36ee35a1c4fd296
+    .agents/skills/gh/references/attachments.md: sha256:6afcfe2dac229f85647044d74804e549dda91a49bcdf2c0876a8e4b1e0386202
+    .agents/skills/gh/references/auth.md: sha256:1406df46c34bc863fb72e989392d40878dc7c4bd42d26a247d99f1412f60d08d
+    .agents/skills/gh/references/discussions.md: sha256:b1f225ec7ad3733ae66b4e345285d4910ac30d7ab538748754f7e2d000e07618
+    .agents/skills/gh/references/events.md: sha256:e1623ebc1b2a7d811982d887cdc37095c4da1b4a7b8ba3171a631ec0202a72b8
+    .agents/skills/gh/references/issue-artifacts.md: sha256:e67fe753ffa809ee9864b5b073b121614ee14460eddb32e9d6b5f098f19eb751
+    .agents/skills/gh/references/issue-relationships.md: sha256:5d8f6ddef8e9a841b4620b3c1ad6f0a3a6bd1cd6f7b6b3cdd59ea04a9b8752ff
+    .agents/skills/gh/references/other-notes.md: sha256:a1b3eb2bea5faffe0f32ece3385f96e5d3f1413be73110c190c101bcd4fb6d08
+    .agents/skills/gh/references/output-and-api.md: sha256:47e58b37a7e5bd5b790dd22b5f3949ad0b9ab938a333d50eafa37cc3747a2134
+    .agents/skills/gh/references/reading-files.md: sha256:c8dd5ed112fdc45cc20017db1e822074f2b3f73af1eaa5e6162dfc5e1829accc
+    .agents/skills/gh/references/search.md: sha256:6db58dc35488af29fef05bfd3e953c127aa08719cd9c397a3bf8eceb31a30ded
+  content_hash: sha256:803594c2a152c5e5cc8651a1fcdf0cb81a9284e865ec4706d37ff21c324817cc
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:6da4adc42392c8485e40b4251c7e332fc3352df1947c9ffade71dd60b14a7a4f
+- repo_url: code-and-sorts/awesome-copilot-agents
+  materialization_repo_url: Code-and-Sorts/awesome-copilot-agents
+  name: jira-cli
+  host: github.com
+  resolved_commit: a26d912e4a42122e1f99cda61445fe5226aae541
+  resolved_ref: a26d912e4a42122e1f99cda61445fe5226aae541
+  version: unknown
+  virtual_path: skills/jira-cli
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/jira-cli
+  - .agents/skills/jira-cli/LICENSE
+  - .agents/skills/jira-cli/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/jira-cli/LICENSE: sha256:163175ada952e53bfc3ca6a1861c55b80cc4040b50e82c88cf0a11eddb187030
+    .agents/skills/jira-cli/SKILL.md: sha256:8632f21ad80df27c58463d4d228e9c8f0bcec2c4ba9e09ae2579725bed9aea5f
+  content_hash: sha256:02b4690b14ff48f37cb3b433a753bf0ec9a6a22e5706d0df3abdcc79dc743564
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:163175ada952e53bfc3ca6a1861c55b80cc4040b50e82c88cf0a11eddb187030
 - repo_url: datadog/pup
   materialization_repo_url: DataDog/pup
   name: dd-apm
@@ -47,6 +162,13 @@ dependencies:
   virtual_path: skills/dd-apm
   is_virtual: true
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dd-apm
+  - .agents/skills/dd-apm/LICENSE
+  - .agents/skills/dd-apm/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/dd-apm/LICENSE: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+    .agents/skills/dd-apm/SKILL.md: sha256:344f05d54f34c2edf181f1d43d9832a51aae928382edf5e20f99998dcbc53fc2
   content_hash: sha256:206f0e55033829714f147ad20198bf4195a6aa49c5ed64f7879c18c530bccb26
   carried_licenses:
   - path: LICENSE
@@ -62,6 +184,13 @@ dependencies:
   virtual_path: skills/dd-docs
   is_virtual: true
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dd-docs
+  - .agents/skills/dd-docs/LICENSE
+  - .agents/skills/dd-docs/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/dd-docs/LICENSE: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+    .agents/skills/dd-docs/SKILL.md: sha256:7186e4e71c4d14175bb1f41974e30f64a861072a82e7b197e69a1838645073d9
   content_hash: sha256:46ad37fa21b3dfcc250f048ed9a2a2108e5bf02d9dc2d3be646202c6816796b5
   carried_licenses:
   - path: LICENSE
@@ -77,6 +206,13 @@ dependencies:
   virtual_path: skills/dd-logs
   is_virtual: true
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dd-logs
+  - .agents/skills/dd-logs/LICENSE
+  - .agents/skills/dd-logs/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/dd-logs/LICENSE: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+    .agents/skills/dd-logs/SKILL.md: sha256:008eafa3a4f5f9ac0ce61d6a890b27e29d55efe2f91f01b1bf5c3fbb95d1cf47
   content_hash: sha256:f608cdf9e579d02c2a0a69ef77ed33ee07017d5b6a2a8db53c9aafb7ee38b204
   carried_licenses:
   - path: LICENSE
@@ -92,6 +228,13 @@ dependencies:
   virtual_path: skills/dd-pup
   is_virtual: true
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dd-pup
+  - .agents/skills/dd-pup/LICENSE
+  - .agents/skills/dd-pup/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/dd-pup/LICENSE: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+    .agents/skills/dd-pup/SKILL.md: sha256:3900c04eb7bf3cc96abbaa18da642cda84632a2179a85407eeec7a6f4f3e71a6
   content_hash: sha256:bca012d8497af650bf0d7adff9dcad544205bb18abe6ed8420ec660e9f5cb43e
   carried_licenses:
   - path: LICENSE
@@ -107,9 +250,579 @@ dependencies:
   virtual_path: skills/dd-triage-flaky-test
   is_virtual: true
   package_type: claude_skill
+  deployed_files:
+  - .agents/skills/dd-triage-flaky-test
+  - .agents/skills/dd-triage-flaky-test/LICENSE
+  - .agents/skills/dd-triage-flaky-test/SKILL.md
+  - .agents/skills/dd-triage-flaky-test/references/fix-patterns.md
+  deployed_file_hashes:
+    .agents/skills/dd-triage-flaky-test/LICENSE: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+    .agents/skills/dd-triage-flaky-test/SKILL.md: sha256:97731a431e3d18d35b5b87e585e7ff84ed65856acb8f3105827a716ac9c6f1c2
+    .agents/skills/dd-triage-flaky-test/references/fix-patterns.md: sha256:9b82d2b3248a7c1edfd428ee22ee1eb04bde61726cda8d28119615ae4e4da01f
   content_hash: sha256:0bac9fa4b7cd138f0107008fc1b30c2bce48ef2a9c7afd6df09d6f84fc4cbe74
   carried_licenses:
   - path: LICENSE
     source: LICENSE
     hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
-deployments: []
+- repo_url: juliusbrussee/caveman
+  materialization_repo_url: JuliusBrussee/caveman
+  name: caveman
+  host: github.com
+  resolved_commit: 35c0b3066f039a5e49f07faec2585270da15e37f
+  resolved_ref: v5.1.0
+  version: unknown
+  virtual_path: skills
+  is_virtual: true
+  package_type: invalid
+  content_hash: sha256:106ee14f048c023d1fe3b6cb6f2ae52fda71718b44824ef84e229e15bf86400f
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: cavecrew/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-commit/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-compress/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-discover/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-evidence-review/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-explore/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-help/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-learn/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-manage/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-optimize/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-review/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-setup/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman-stats/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: caveman/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: investigate-first/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: lean-build/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: megacave/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: migration/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: safe-refactor/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: surgical-patch/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: ultracave/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+  - path: verify-and-stop/LICENSE
+    source: LICENSE
+    hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- repo_url: pchuri/confluence-cli
+  name: confluence
+  host: github.com
+  resolved_commit: 69878bc72375d5d81f5016a00806fc38fed281dc
+  resolved_ref: v2.31.7
+  version: unknown
+  virtual_path: plugins/confluence/skills/confluence
+  is_virtual: true
+  package_type: claude_skill
+  deployed_files:
+  - .agents/skills/confluence
+  - .agents/skills/confluence/LICENSE
+  - .agents/skills/confluence/SKILL.md
+  deployed_file_hashes:
+    .agents/skills/confluence/LICENSE: sha256:21160b13fd926fdb83b63ce07fc52539d336aac7bade1c681340c0850e645034
+    .agents/skills/confluence/SKILL.md: sha256:30a19e866f900ec57a85db3bf5896f228e852d4c3e0ad57ac57cd9c317c1c7b5
+  content_hash: sha256:d5a526a64b05555f35917a988d3cc8b03f6849eaacb55541bb921254b1361f7f
+  carried_licenses:
+  - path: LICENSE
+    source: LICENSE
+    hash: sha256:21160b13fd926fdb83b63ce07fc52539d336aac7bade1c681340c0850e645034
+deployments:
+- kind: project-relative
+  target: copilot
+  value: .copilot/agents/cicd.agent.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  content_hash: sha256:a38dacdddefc3abf078acd391131b242f571fb26912fe321aa99cc82dda32f85
+- kind: project-relative
+  target: copilot
+  value: .copilot/agents/logs.agent.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  content_hash: sha256:7926391582045d6027917d05d6eb5dffa1f0a5d5f395f562425120312bc466f4
+- kind: project-relative
+  target: copilot
+  value: .copilot/agents/traces.agent.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  content_hash: sha256:679101eee983bda48d39bee6fe7f4f03f966c7ba33d899ae9f8b40f0b7bf20fa
+- kind: project-relative
+  target: copilot
+  value: .copilot/agents/usage-metering.agent.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  content_hash: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
+- kind: project-relative
+  target: gemini
+  value: .gemini/agents/cicd.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  content_hash: sha256:f5d9e42bf3de2b1b2b3a63e2d92990254263d59e41302e9b09551fc1773c6956
+- kind: project-relative
+  target: gemini
+  value: .gemini/agents/logs.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  content_hash: sha256:fd93caafd607e6a40cfe3cad99a1e22e5bac9fc9f4969b6ea5857c19fea7235a
+- kind: project-relative
+  target: gemini
+  value: .gemini/agents/traces.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  content_hash: sha256:8cb41af17c83ab41bf2ba7cb9b6702012ee23203f6ff8aa03ccd3ffb04e428ae
+- kind: project-relative
+  target: gemini
+  value: .gemini/agents/usage-metering.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  content_hash: sha256:5ce6c770726918b65b4167ca9a1b2101c37dbc12c640fcc4a5526436526d671e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/confluence
+  runtime: null
+  scope: user
+  owners:
+  - pchuri/confluence-cli/plugins/confluence/skills/confluence
+  active_owner: pchuri/confluence-cli/plugins/confluence/skills/confluence
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/confluence/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - pchuri/confluence-cli/plugins/confluence/skills/confluence
+  active_owner: pchuri/confluence-cli/plugins/confluence/skills/confluence
+  content_hash: sha256:21160b13fd926fdb83b63ce07fc52539d336aac7bade1c681340c0850e645034
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/confluence/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - pchuri/confluence-cli/plugins/confluence/skills/confluence
+  active_owner: pchuri/confluence-cli/plugins/confluence/skills/confluence
+  content_hash: sha256:30a19e866f900ec57a85db3bf5896f228e852d4c3e0ad57ac57cd9c317c1c7b5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-apm
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-apm
+  active_owner: datadog/pup/skills/dd-apm
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-apm/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-apm
+  active_owner: datadog/pup/skills/dd-apm
+  content_hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-apm/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-apm
+  active_owner: datadog/pup/skills/dd-apm
+  content_hash: sha256:344f05d54f34c2edf181f1d43d9832a51aae928382edf5e20f99998dcbc53fc2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-docs
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-docs
+  active_owner: datadog/pup/skills/dd-docs
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-docs/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-docs
+  active_owner: datadog/pup/skills/dd-docs
+  content_hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-docs/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-docs
+  active_owner: datadog/pup/skills/dd-docs
+  content_hash: sha256:7186e4e71c4d14175bb1f41974e30f64a861072a82e7b197e69a1838645073d9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-logs
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-logs
+  active_owner: datadog/pup/skills/dd-logs
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-logs/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-logs
+  active_owner: datadog/pup/skills/dd-logs
+  content_hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-logs/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-logs
+  active_owner: datadog/pup/skills/dd-logs
+  content_hash: sha256:008eafa3a4f5f9ac0ce61d6a890b27e29d55efe2f91f01b1bf5c3fbb95d1cf47
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-pup
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-pup
+  active_owner: datadog/pup/skills/dd-pup
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-pup/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-pup
+  active_owner: datadog/pup/skills/dd-pup
+  content_hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-pup/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-pup
+  active_owner: datadog/pup/skills/dd-pup
+  content_hash: sha256:3900c04eb7bf3cc96abbaa18da642cda84632a2179a85407eeec7a6f4f3e71a6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-triage-flaky-test
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-triage-flaky-test
+  active_owner: datadog/pup/skills/dd-triage-flaky-test
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-triage-flaky-test/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-triage-flaky-test
+  active_owner: datadog/pup/skills/dd-triage-flaky-test
+  content_hash: sha256:62d0f2513ee33cf460e1afbbac9d4ee2b2351405d39a08c8f5f2687da2dd7475
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-triage-flaky-test/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-triage-flaky-test
+  active_owner: datadog/pup/skills/dd-triage-flaky-test
+  content_hash: sha256:97731a431e3d18d35b5b87e585e7ff84ed65856acb8f3105827a716ac9c6f1c2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/dd-triage-flaky-test/references/fix-patterns.md
+  runtime: null
+  scope: user
+  owners:
+  - datadog/pup/skills/dd-triage-flaky-test
+  active_owner: datadog/pup/skills/dd-triage-flaky-test
+  content_hash: sha256:9b82d2b3248a7c1edfd428ee22ee1eb04bde61726cda8d28119615ae4e4da01f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh-pr-review
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/skills/gh-pr-review
+  active_owner: ~/workspace/drowze-skills/skills/gh-pr-review
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh-pr-review/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/skills/gh-pr-review
+  active_owner: ~/workspace/drowze-skills/skills/gh-pr-review
+  content_hash: sha256:5cb4e49425aca55a7c2570ea5287f6c82f49a702baf699aea3784be84cd8ff16
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:6da4adc42392c8485e40b4251c7e332fc3352df1947c9ffade71dd60b14a7a4f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:91de1ff8e86fa6e991501adae113415219bcdf889f4818f4c36ee35a1c4fd296
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/attachments.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:6afcfe2dac229f85647044d74804e549dda91a49bcdf2c0876a8e4b1e0386202
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/auth.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:1406df46c34bc863fb72e989392d40878dc7c4bd42d26a247d99f1412f60d08d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/discussions.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:b1f225ec7ad3733ae66b4e345285d4910ac30d7ab538748754f7e2d000e07618
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/events.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:e1623ebc1b2a7d811982d887cdc37095c4da1b4a7b8ba3171a631ec0202a72b8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/issue-artifacts.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:e67fe753ffa809ee9864b5b073b121614ee14460eddb32e9d6b5f098f19eb751
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/issue-relationships.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:5d8f6ddef8e9a841b4620b3c1ad6f0a3a6bd1cd6f7b6b3cdd59ea04a9b8752ff
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/other-notes.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:a1b3eb2bea5faffe0f32ece3385f96e5d3f1413be73110c190c101bcd4fb6d08
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/output-and-api.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:47e58b37a7e5bd5b790dd22b5f3949ad0b9ab938a333d50eafa37cc3747a2134
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/reading-files.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:c8dd5ed112fdc45cc20017db1e822074f2b3f73af1eaa5e6162dfc5e1829accc
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/gh/references/search.md
+  runtime: null
+  scope: user
+  owners:
+  - cli/cli/skills/gh
+  active_owner: cli/cli/skills/gh
+  content_hash: sha256:6db58dc35488af29fef05bfd3e953c127aa08719cd9c397a3bf8eceb31a30ded
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/jira-cli
+  runtime: null
+  scope: user
+  owners:
+  - code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  active_owner: code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/jira-cli/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  active_owner: code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  content_hash: sha256:163175ada952e53bfc3ca6a1861c55b80cc4040b50e82c88cf0a11eddb187030
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/jira-cli/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  active_owner: code-and-sorts/awesome-copilot-agents/skills/jira-cli
+  content_hash: sha256:8632f21ad80df27c58463d4d228e9c8f0bcec2c4ba9e09ae2579725bed9aea5f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ticket-scope-review
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/skills/ticket-scope-review
+  active_owner: ~/workspace/drowze-skills/skills/ticket-scope-review
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ticket-scope-review/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/skills/ticket-scope-review
+  active_owner: ~/workspace/drowze-skills/skills/ticket-scope-review
+  content_hash: sha256:c2c4244a1c1e540c908f53ce93e2ef7e263c9b56b0a41a624aeec844af8abe09
+- kind: project-relative
+  target: opencode
+  value: .config/opencode/agents/cicd.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/cicd.agent.md
+  content_hash: sha256:a38dacdddefc3abf078acd391131b242f571fb26912fe321aa99cc82dda32f85
+- kind: project-relative
+  target: opencode
+  value: .config/opencode/agents/logs.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/logs.agent.md
+  content_hash: sha256:7926391582045d6027917d05d6eb5dffa1f0a5d5f395f562425120312bc466f4
+- kind: project-relative
+  target: opencode
+  value: .config/opencode/agents/traces.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/traces.agent.md
+  content_hash: sha256:679101eee983bda48d39bee6fe7f4f03f966c7ba33d899ae9f8b40f0b7bf20fa
+- kind: project-relative
+  target: opencode
+  value: .config/opencode/agents/usage-metering.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
+  content_hash: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
