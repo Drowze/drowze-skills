@@ -48,7 +48,7 @@ dependencies:
         - surgical-patch
         - ultracave
         - verify-and-stop
-
+    - DietrichGebert/ponytail/skills/ponytail#v5.4.0
     - Code-and-Sorts/awesome-copilot-agents/skills/jira-cli#a26d912e4a42122e1f99cda61445fe5226aae541
     - cli/cli/skills/gh#v2.108.0
     - pchuri/confluence-cli/plugins/confluence/skills/confluence#v2.31.7
