@@ -273,8 +273,201 @@ dependencies:
   version: unknown
   virtual_path: skills
   is_virtual: true
-  package_type: invalid
+  package_type: skill_bundle
+  deployed_files:
+  - .agents/skills/cavecrew
+  - .agents/skills/cavecrew/LICENSE
+  - .agents/skills/cavecrew/README.md
+  - .agents/skills/cavecrew/SKILL.md
+  - .agents/skills/caveman
+  - .agents/skills/caveman-commit
+  - .agents/skills/caveman-commit/LICENSE
+  - .agents/skills/caveman-commit/README.md
+  - .agents/skills/caveman-commit/SKILL.md
+  - .agents/skills/caveman-compress
+  - .agents/skills/caveman-compress/LICENSE
+  - .agents/skills/caveman-compress/README.md
+  - .agents/skills/caveman-compress/SECURITY.md
+  - .agents/skills/caveman-compress/SKILL.md
+  - .agents/skills/caveman-compress/scripts/__init__.py
+  - .agents/skills/caveman-compress/scripts/__main__.py
+  - .agents/skills/caveman-compress/scripts/benchmark.py
+  - .agents/skills/caveman-compress/scripts/cli.py
+  - .agents/skills/caveman-compress/scripts/compress.py
+  - .agents/skills/caveman-compress/scripts/detect.py
+  - .agents/skills/caveman-compress/scripts/validate.py
+  - .agents/skills/caveman-discover
+  - .agents/skills/caveman-discover/LICENSE
+  - .agents/skills/caveman-discover/SKILL.md
+  - .agents/skills/caveman-evidence-review
+  - .agents/skills/caveman-evidence-review/LICENSE
+  - .agents/skills/caveman-evidence-review/SKILL.md
+  - .agents/skills/caveman-explore
+  - .agents/skills/caveman-explore/LICENSE
+  - .agents/skills/caveman-explore/SKILL.md
+  - .agents/skills/caveman-explore/package.json
+  - .agents/skills/caveman-explore/tests/skill-file.test.mjs
+  - .agents/skills/caveman-help
+  - .agents/skills/caveman-help/LICENSE
+  - .agents/skills/caveman-help/README.md
+  - .agents/skills/caveman-help/SKILL.md
+  - .agents/skills/caveman-learn
+  - .agents/skills/caveman-learn/LICENSE
+  - .agents/skills/caveman-learn/README.md
+  - .agents/skills/caveman-learn/SKILL.md
+  - .agents/skills/caveman-learn/package.json
+  - .agents/skills/caveman-learn/tests/index.js
+  - .agents/skills/caveman-learn/tests/skill-file.test.mjs
+  - .agents/skills/caveman-manage
+  - .agents/skills/caveman-manage/LICENSE
+  - .agents/skills/caveman-manage/SKILL.md
+  - .agents/skills/caveman-optimize
+  - .agents/skills/caveman-optimize/LICENSE
+  - .agents/skills/caveman-optimize/SKILL.md
+  - .agents/skills/caveman-review
+  - .agents/skills/caveman-review/LICENSE
+  - .agents/skills/caveman-review/README.md
+  - .agents/skills/caveman-review/SKILL.md
+  - .agents/skills/caveman-setup
+  - .agents/skills/caveman-setup/LICENSE
+  - .agents/skills/caveman-setup/SKILL.md
+  - .agents/skills/caveman-stats
+  - .agents/skills/caveman-stats/LICENSE
+  - .agents/skills/caveman-stats/README.md
+  - .agents/skills/caveman-stats/SKILL.md
+  - .agents/skills/caveman/LICENSE
+  - .agents/skills/caveman/README.md
+  - .agents/skills/caveman/SKILL.md
+  - .agents/skills/investigate-first
+  - .agents/skills/investigate-first/LICENSE
+  - .agents/skills/investigate-first/SKILL.md
+  - .agents/skills/investigate-first/agents/openai.yaml
+  - .agents/skills/lean-build
+  - .agents/skills/lean-build/LICENSE
+  - .agents/skills/lean-build/SKILL.md
+  - .agents/skills/lean-build/agents/openai.yaml
+  - .agents/skills/megacave
+  - .agents/skills/megacave/LICENSE
+  - .agents/skills/megacave/README.md
+  - .agents/skills/megacave/SKILL.md
+  - .agents/skills/migration
+  - .agents/skills/migration/LICENSE
+  - .agents/skills/migration/SKILL.md
+  - .agents/skills/migration/agents/openai.yaml
+  - .agents/skills/safe-refactor
+  - .agents/skills/safe-refactor/LICENSE
+  - .agents/skills/safe-refactor/SKILL.md
+  - .agents/skills/safe-refactor/agents/openai.yaml
+  - .agents/skills/surgical-patch
+  - .agents/skills/surgical-patch/LICENSE
+  - .agents/skills/surgical-patch/SKILL.md
+  - .agents/skills/surgical-patch/agents/openai.yaml
+  - .agents/skills/ultracave
+  - .agents/skills/ultracave/LICENSE
+  - .agents/skills/ultracave/README.md
+  - .agents/skills/ultracave/SKILL.md
+  - .agents/skills/verify-and-stop
+  - .agents/skills/verify-and-stop/LICENSE
+  - .agents/skills/verify-and-stop/SKILL.md
+  - .agents/skills/verify-and-stop/agents/openai.yaml
+  deployed_file_hashes:
+    .agents/skills/cavecrew/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/cavecrew/README.md: sha256:42e9972951719548b83402c726e8c07a01305e609c3d49626d1cab7dc5af7315
+    .agents/skills/cavecrew/SKILL.md: sha256:e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674
+    .agents/skills/caveman-commit/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-commit/README.md: sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa
+    .agents/skills/caveman-commit/SKILL.md: sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193
+    .agents/skills/caveman-compress/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-compress/README.md: sha256:6de8dae3136ed5ce445e5fcb7eb1acd8ad621b78992d08ff0cbabe995e751f59
+    .agents/skills/caveman-compress/SECURITY.md: sha256:8f8a9bf09e2892b8241f7c1288ace1e9d315c827fab001c78129f6ef7878e6f5
+    .agents/skills/caveman-compress/SKILL.md: sha256:86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9
+    .agents/skills/caveman-compress/scripts/__init__.py: sha256:429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f
+    .agents/skills/caveman-compress/scripts/__main__.py: sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279
+    .agents/skills/caveman-compress/scripts/benchmark.py: sha256:6ff5098db623154161503595e3ef513516d1d47bed7c264c7e0378581945767b
+    .agents/skills/caveman-compress/scripts/cli.py: sha256:da00e6e790232ff470761ab88749f42f753b42630c9b46360e3c56166c5355e9
+    .agents/skills/caveman-compress/scripts/compress.py: sha256:f7d44311d34171bdeb9b1b8ea12d979e686d48991c9b96b77bdd5c391f87b72f
+    .agents/skills/caveman-compress/scripts/detect.py: sha256:d49428a027db471e3ab2bb667864f457fbf40b4344ff97a6f812ec9be304c07c
+    .agents/skills/caveman-compress/scripts/validate.py: sha256:125ed49ea634fe5f1865bc56263910fe37288f839f931e985ed40b4a868d35fd
+    .agents/skills/caveman-discover/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-discover/SKILL.md: sha256:0483d17fce14ca5bbfcf1e085c180412dc20a672f5e8e4171fd0bbbb6f42b81a
+    .agents/skills/caveman-evidence-review/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-evidence-review/SKILL.md: sha256:05bd896c76a41918fe7b87113dabe852117727a579a7e445891aa41391ed57c2
+    .agents/skills/caveman-explore/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-explore/SKILL.md: sha256:583e5fb5c51590ecc63ca91d9796e968e5133837be61e66b2b7d43d48d04271f
+    .agents/skills/caveman-explore/package.json: sha256:ab6c6186b9b87d4a68183625d23ef422e05e99aeab9228cac2924fc5391dc7a6
+    .agents/skills/caveman-explore/tests/skill-file.test.mjs: sha256:20ebd37f0846d5a7d5c04cfc7194ac515077f42c4bc3eb13f26be08972573b9a
+    .agents/skills/caveman-help/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-help/README.md: sha256:b88d5e36dfab3a681f52d6b4bfcdbe188aebd2ef9decf7f58b025a75867810e3
+    .agents/skills/caveman-help/SKILL.md: sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d
+    .agents/skills/caveman-learn/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-learn/README.md: sha256:ddfc56c25014003ef38de2e15fb712872183ab16c05db47aa342e775b13d3fe4
+    .agents/skills/caveman-learn/SKILL.md: sha256:05e803e8024786b4abf78cb89ccbd6aa3834a042f398fc84a69f5652368b2d0a
+    .agents/skills/caveman-learn/package.json: sha256:8a6b98d06c1b12a7b0378a33f16d12432095bc80526338b7d0bb42f3ccd734f9
+    .agents/skills/caveman-learn/tests/index.js: sha256:93e0e2e9f6f2ec9ebf0c1ef494ecc0a083f82317aca074e20a1b0b2e50da2e05
+    .agents/skills/caveman-learn/tests/skill-file.test.mjs: sha256:9b6ea9cebe98cb24ce29e0f2a55f0af9cd272655a26c482967dc8fb4fff0cbfe
+    .agents/skills/caveman-manage/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-manage/SKILL.md: sha256:3404a3c8651d63b6a7c02ccda17fcb4fca2489e931bb814580979a9ff548a48e
+    .agents/skills/caveman-optimize/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-optimize/SKILL.md: sha256:93f391beb93198b5bf9c0c21bc8b7b194e57cb7855fbf05384a4a5d6dd8c06cb
+    .agents/skills/caveman-review/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-review/README.md: sha256:a06403b2722a069a9a2b0011772ae73296e68b4e46ace2f4b42b4ea546052b64
+    .agents/skills/caveman-review/SKILL.md: sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8
+    .agents/skills/caveman-setup/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-setup/SKILL.md: sha256:42c8b8eeba19c6d4ffd3c421be60a7e8b5c0e5108fd4496f0be3c7ced90bfd5f
+    .agents/skills/caveman-stats/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman-stats/README.md: sha256:a6d778cf6dd8382b7c27695aa57e5d2d70e93c5b326347f6c17162f56cddbfd6
+    .agents/skills/caveman-stats/SKILL.md: sha256:245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4
+    .agents/skills/caveman/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/caveman/README.md: sha256:e8b22f37ccb204bd00cdf98c723c0df37aeda1f5863e9ad1d634f5c839d99e5d
+    .agents/skills/caveman/SKILL.md: sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b
+    .agents/skills/investigate-first/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/investigate-first/SKILL.md: sha256:7cc19dd2fc457eb20d65c44dee4d1b72dcdfcd1617182f5bff666700f2a055d8
+    .agents/skills/investigate-first/agents/openai.yaml: sha256:9836c3e7e71564810abb1eeb66341e8ef180c457d4e121fe772cbf53e41a9268
+    .agents/skills/lean-build/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/lean-build/SKILL.md: sha256:4d498073c6312858b220e9a04b7456c2485c734edb077f6bb17d88a7ed96ad7a
+    .agents/skills/lean-build/agents/openai.yaml: sha256:8eb3226d28dae6e1d301bee89919e1309574e41b871761155547b1b510500335
+    .agents/skills/megacave/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/megacave/README.md: sha256:abeda79940cf9368492e3376744b92e88d38700432b6b06da9125d98e6c25977
+    .agents/skills/megacave/SKILL.md: sha256:139105296c0686c1ee24610caca1db293ab84162beb0d94aa7a9ad7cbc3352bf
+    .agents/skills/migration/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/migration/SKILL.md: sha256:fe7cf96a58b0521130fbb886dab2a326869d6ed0001e0306fd244014ba7a9662
+    .agents/skills/migration/agents/openai.yaml: sha256:ca7090ae9c9465fb7075eb650d530757bd73530437a02ae1ed22e41e3bf0ba79
+    .agents/skills/safe-refactor/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/safe-refactor/SKILL.md: sha256:cd52867aba26aafb53379d43068cef9b2feca3a3fff850f877a99f710ccd02c0
+    .agents/skills/safe-refactor/agents/openai.yaml: sha256:df608465dc32de1926bfc91ea0beabe9bc61198c121ff1eef0d2e6d74dd67ac1
+    .agents/skills/surgical-patch/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/surgical-patch/SKILL.md: sha256:81ea9f7b51409970099e04b98875dd65806cd35472f9a774b847030328187387
+    .agents/skills/surgical-patch/agents/openai.yaml: sha256:269d7ea7ce5a40499236f7b70d711727f5650a94686283b657076e3cbd56d92f
+    .agents/skills/ultracave/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/ultracave/README.md: sha256:3f4138ddc07c08bb41946f96a41e4cee8800d979ed458d0eec35959686ea781a
+    .agents/skills/ultracave/SKILL.md: sha256:a8da5b0b3501b853e1b98f2ae09fe8dc9c0edf481b1d3fa9529f8557011c1ef8
+    .agents/skills/verify-and-stop/LICENSE: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+    .agents/skills/verify-and-stop/SKILL.md: sha256:3d5599f49771b864eba94f27f456fda295c48c1a37fa6ba2f65fdcb13cc32acb
+    .agents/skills/verify-and-stop/agents/openai.yaml: sha256:9efaaae6ffe812827c1c70af326ebc58b75455f99512f11dc3afccd0298cb45d
   content_hash: sha256:106ee14f048c023d1fe3b6cb6f2ae52fda71718b44824ef84e229e15bf86400f
+  skill_paths:
+    cavecrew: cavecrew
+    caveman: caveman
+    caveman-commit: caveman-commit
+    caveman-compress: caveman-compress
+    caveman-discover: caveman-discover
+    caveman-evidence-review: caveman-evidence-review
+    caveman-explore: caveman-explore
+    caveman-help: caveman-help
+    caveman-learn: caveman-learn
+    caveman-manage: caveman-manage
+    caveman-optimize: caveman-optimize
+    caveman-review: caveman-review
+    caveman-setup: caveman-setup
+    caveman-stats: caveman-stats
+    investigate-first: investigate-first
+    lean-build: lean-build
+    megacave: megacave
+    migration: migration
+    safe-refactor: safe-refactor
+    surgical-patch: surgical-patch
+    ultracave: ultracave
+    verify-and-stop: verify-and-stop
   carried_licenses:
   - path: LICENSE
     source: LICENSE
@@ -439,6 +632,573 @@ deployments:
   - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   content_hash: sha256:5ce6c770726918b65b4167ca9a1b2101c37dbc12c640fcc4a5526436526d671e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/cavecrew
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/cavecrew/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/cavecrew/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:42e9972951719548b83402c726e8c07a01305e609c3d49626d1cab7dc5af7315
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/cavecrew/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-commit
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-commit/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-commit/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:a2e82924b487fc1845114c247b47c2d3c2d1bd60f90bbfa60e9831319eb964fa
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-commit/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:c788a282fc75b981b421dfdad5d84ea7f83f946c126daa39cfc7d3f97845e193
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:6de8dae3136ed5ce445e5fcb7eb1acd8ad621b78992d08ff0cbabe995e751f59
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/SECURITY.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:8f8a9bf09e2892b8241f7c1288ace1e9d315c827fab001c78129f6ef7878e6f5
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/__init__.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:429c3e1c5cc5b9705f28d77f303c728304ae68693913ad3d5ce9b5a44c8ee40f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/__main__.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:6d8b7d7846a845059d7a3107143f11131f63c5511d669b44085b15ec5e3d2279
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/benchmark.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:6ff5098db623154161503595e3ef513516d1d47bed7c264c7e0378581945767b
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/cli.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:da00e6e790232ff470761ab88749f42f753b42630c9b46360e3c56166c5355e9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/compress.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:f7d44311d34171bdeb9b1b8ea12d979e686d48991c9b96b77bdd5c391f87b72f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/detect.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:d49428a027db471e3ab2bb667864f457fbf40b4344ff97a6f812ec9be304c07c
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-compress/scripts/validate.py
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:125ed49ea634fe5f1865bc56263910fe37288f839f931e985ed40b4a868d35fd
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-discover
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-discover/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-discover/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:0483d17fce14ca5bbfcf1e085c180412dc20a672f5e8e4171fd0bbbb6f42b81a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-evidence-review
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-evidence-review/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-evidence-review/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:05bd896c76a41918fe7b87113dabe852117727a579a7e445891aa41391ed57c2
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-explore
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-explore/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-explore/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:583e5fb5c51590ecc63ca91d9796e968e5133837be61e66b2b7d43d48d04271f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-explore/package.json
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:ab6c6186b9b87d4a68183625d23ef422e05e99aeab9228cac2924fc5391dc7a6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-explore/tests/skill-file.test.mjs
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:20ebd37f0846d5a7d5c04cfc7194ac515077f42c4bc3eb13f26be08972573b9a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-help
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-help/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-help/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:b88d5e36dfab3a681f52d6b4bfcdbe188aebd2ef9decf7f58b025a75867810e3
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-help/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:0bf9ee3fc8a9258b2d5f6b8bf24ac21f0bf2e4b9b4641dbc426b74f18186f81d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:ddfc56c25014003ef38de2e15fb712872183ab16c05db47aa342e775b13d3fe4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:05e803e8024786b4abf78cb89ccbd6aa3834a042f398fc84a69f5652368b2d0a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/package.json
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:8a6b98d06c1b12a7b0378a33f16d12432095bc80526338b7d0bb42f3ccd734f9
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/tests/index.js
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:93e0e2e9f6f2ec9ebf0c1ef494ecc0a083f82317aca074e20a1b0b2e50da2e05
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-learn/tests/skill-file.test.mjs
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:9b6ea9cebe98cb24ce29e0f2a55f0af9cd272655a26c482967dc8fb4fff0cbfe
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-manage
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-manage/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-manage/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:3404a3c8651d63b6a7c02ccda17fcb4fca2489e931bb814580979a9ff548a48e
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-optimize
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-optimize/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-optimize/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:93f391beb93198b5bf9c0c21bc8b7b194e57cb7855fbf05384a4a5d6dd8c06cb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-review
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-review/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-review/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:a06403b2722a069a9a2b0011772ae73296e68b4e46ace2f4b42b4ea546052b64
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-review/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:599330563f19b5c59c3efddffcd7e8d9098b74c29817ab422ccd3253b103fcb8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-setup
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-setup/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-setup/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:42c8b8eeba19c6d4ffd3c421be60a7e8b5c0e5108fd4496f0be3c7ced90bfd5f
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-stats
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-stats/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-stats/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:a6d778cf6dd8382b7c27695aa57e5d2d70e93c5b326347f6c17162f56cddbfd6
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman-stats/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:e8b22f37ccb204bd00cdf98c723c0df37aeda1f5863e9ad1d634f5c839d99e5d
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/caveman/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:415d43518f2b1a9498c15a445d4657117b129ee5e81b19454ce348439cc6672b
 - kind: project-relative
   target: opencode
   value: .agents/skills/confluence
@@ -747,6 +1507,42 @@ deployments:
   content_hash: sha256:6db58dc35488af29fef05bfd3e953c127aa08719cd9c397a3bf8eceb31a30ded
 - kind: project-relative
   target: opencode
+  value: .agents/skills/investigate-first
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/investigate-first/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/investigate-first/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:7cc19dd2fc457eb20d65c44dee4d1b72dcdfcd1617182f5bff666700f2a055d8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/investigate-first/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:9836c3e7e71564810abb1eeb66341e8ef180c457d4e121fe772cbf53e41a9268
+- kind: project-relative
+  target: opencode
   value: .agents/skills/jira-cli
   runtime: null
   scope: user
@@ -774,6 +1570,186 @@ deployments:
   content_hash: sha256:8632f21ad80df27c58463d4d228e9c8f0bcec2c4ba9e09ae2579725bed9aea5f
 - kind: project-relative
   target: opencode
+  value: .agents/skills/lean-build
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/lean-build/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/lean-build/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:4d498073c6312858b220e9a04b7456c2485c734edb077f6bb17d88a7ed96ad7a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/lean-build/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:8eb3226d28dae6e1d301bee89919e1309574e41b871761155547b1b510500335
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/megacave
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/megacave/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/megacave/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:abeda79940cf9368492e3376744b92e88d38700432b6b06da9125d98e6c25977
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/megacave/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:139105296c0686c1ee24610caca1db293ab84162beb0d94aa7a9ad7cbc3352bf
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/migration
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/migration/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/migration/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:fe7cf96a58b0521130fbb886dab2a326869d6ed0001e0306fd244014ba7a9662
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/migration/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:ca7090ae9c9465fb7075eb650d530757bd73530437a02ae1ed22e41e3bf0ba79
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/safe-refactor
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/safe-refactor/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/safe-refactor/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cd52867aba26aafb53379d43068cef9b2feca3a3fff850f877a99f710ccd02c0
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/safe-refactor/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:df608465dc32de1926bfc91ea0beabe9bc61198c121ff1eef0d2e6d74dd67ac1
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/surgical-patch
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/surgical-patch/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/surgical-patch/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:81ea9f7b51409970099e04b98875dd65806cd35472f9a774b847030328187387
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/surgical-patch/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:269d7ea7ce5a40499236f7b70d711727f5650a94686283b657076e3cbd56d92f
+- kind: project-relative
+  target: opencode
   value: .agents/skills/ticket-scope-review
   runtime: null
   scope: user
@@ -790,6 +1766,78 @@ deployments:
   - ~/workspace/drowze-skills/skills/ticket-scope-review
   active_owner: ~/workspace/drowze-skills/skills/ticket-scope-review
   content_hash: sha256:c2c4244a1c1e540c908f53ce93e2ef7e263c9b56b0a41a624aeec844af8abe09
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ultracave
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ultracave/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ultracave/README.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:3f4138ddc07c08bb41946f96a41e4cee8800d979ed458d0eec35959686ea781a
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/ultracave/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:a8da5b0b3501b853e1b98f2ae09fe8dc9c0edf481b1d3fa9529f8557011c1ef8
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/verify-and-stop
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: null
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/verify-and-stop/LICENSE
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/verify-and-stop/SKILL.md
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:3d5599f49771b864eba94f27f456fda295c48c1a37fa6ba2f65fdcb13cc32acb
+- kind: project-relative
+  target: opencode
+  value: .agents/skills/verify-and-stop/agents/openai.yaml
+  runtime: null
+  scope: user
+  owners:
+  - juliusbrussee/caveman/skills
+  active_owner: juliusbrussee/caveman/skills
+  content_hash: sha256:9efaaae6ffe812827c1c70af326ebc58b75455f99512f11dc3afccd0298cb45d
 - kind: project-relative
   target: opencode
   value: .config/opencode/agents/cicd.md

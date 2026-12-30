@@ -26,3 +26,7 @@ dependencies:
   mcp: []
 includes: auto
 scripts: {}
+executables:
+  deny:
+    juliusbrussee/caveman:
+      hooks: true # apm refuses to install caveman because of its 'Cursor' hooks
