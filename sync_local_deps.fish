@@ -21,5 +21,5 @@ set -l local_deps "$(begin
   find ~/workspace/drowze-skills/skills/ -type f -name 'SKILL.md' -exec dirname {} \;
 end | string replace "$HOME" '~' | string join ',')"
 
-LOCAL_DEPS="$local_deps" yq -i '.dependencies.apm |= (strenv(LOCAL_DEPS) | split(",")) + map(select(startswith("~/") | not))' apm.yml
+LOCAL_DEPS="$local_deps" yq -i '.dependencies.apm |= (strenv(LOCAL_DEPS) | split(",")) + map(select((type != "!!str") or (startswith("~/") | not)))' apm.yml
 apm lock # write changes to apm.lock.yaml

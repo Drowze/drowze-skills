@@ -14,12 +14,41 @@ dependencies:
     - ~/workspace/drowze-skills/agents/pup/logs.agent.md
     - ~/workspace/drowze-skills/skills/ticket-scope-review
     - ~/workspace/drowze-skills/skills/gh-pr-review
-    - DataDog/pup/skills/dd-apm#v3.4.0
-    - DataDog/pup/skills/dd-docs#v3.4.0
-    - DataDog/pup/skills/dd-logs#v3.4.0
-    - DataDog/pup/skills/dd-pup#v3.4.0
-    - DataDog/pup/skills/dd-triage-flaky-test#v3.4.0
-    - JuliusBrussee/caveman/skills#v5.1.0 # TODO: install agents? or give up of this?
+    - git: DataDog/pup
+      path: skills
+      ref: v3.4.0
+      skills:
+        - dd-docs
+        - dd-logs
+        - dd-pup
+        - dd-triage-flaky-test
+    - git: JuliusBrussee/caveman # TODO: install agents? or give up of this?
+      path: skills
+      ref: v5.1.0
+      skills:
+        # - cavecrew # Refers to three separate Caveman subagent presets # TODO: install caveman agents?
+        - caveman
+        - caveman-commit
+        - caveman-compress
+        # - caveman-discover # Labels workflows for Caveman Cloud gateway traffic
+        # - caveman-evidence-review # Requires Caveman Cloud MCP tools or CLI
+        - caveman-explore
+        # - caveman-help # Provides caveman help and documentation
+        # - caveman-learn # Requires caveman learn; some workflows also require Caveman memory
+        # - caveman-manage # Requires Caveman Cloud MCP tools or CLI
+        # - caveman-optimize # Requires an authenticated Caveman CLI session
+        - caveman-review
+        # - caveman-setup # Integrates an app with the Caveman gateway
+        # - caveman-stats
+        - investigate-first
+        - lean-build
+        # - megacave # In Chinese.
+        - migration
+        - safe-refactor
+        - surgical-patch
+        - ultracave
+        - verify-and-stop
+
     - Code-and-Sorts/awesome-copilot-agents/skills/jira-cli#a26d912e4a42122e1f99cda61445fe5226aae541
     - cli/cli/skills/gh#v2.108.0
     - pchuri/confluence-cli/plugins/confluence/skills/confluence#v2.31.7
