@@ -32,6 +32,21 @@ dependencies:
   source: local
   local_path: ~/workspace/drowze-skills/skills/gh-pr-review
   content_hash: sha256:ebacac40b3a444fc23924e9826e9168acf74914ac8187d76fb048977aa0bc1a2
+- repo_url: _local/implementation-plan-create.prompt.md
+  name: implementation-plan-create.prompt.md
+  version: 1.0.0
+  package_type: apm_package
+  deployed_files:
+  - .config/opencode/commands/implementation-plan-create.md
+  - .copilot/prompts/implementation-plan-create.prompt.md
+  - .gemini/commands/implementation-plan-create.toml
+  deployed_file_hashes:
+    .config/opencode/commands/implementation-plan-create.md: sha256:335966c32bbb4a76480f1a0003cc52a0459c1d1e357b00c64622726e20fe20ef
+    .copilot/prompts/implementation-plan-create.prompt.md: sha256:320599c7ac7b1cd52bbce9722a326b56b7f041f9eb2de530a718a2b3afccfb03
+    .gemini/commands/implementation-plan-create.toml: sha256:571bcc9e3c33a3a31db73f8220257ea595285e9962eb5115d6fd084b8ae8f4a1
+  source: local
+  local_path: ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  content_hash: sha256:b124a6b32633440351a0836a062a3dbfeb9e9025e84876cc3d32fe4caf5fe158
 - repo_url: _local/logs.agent.md
   name: logs.agent.md
   version: 1.0.0
@@ -532,6 +547,15 @@ deployments:
   active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   content_hash: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
 - kind: project-relative
+  target: copilot
+  value: .copilot/prompts/implementation-plan-create.prompt.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  active_owner: ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  content_hash: sha256:320599c7ac7b1cd52bbce9722a326b56b7f041f9eb2de530a718a2b3afccfb03
+- kind: project-relative
   target: gemini
   value: .gemini/agents/cicd.md
   runtime: null
@@ -567,6 +591,15 @@ deployments:
   - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   content_hash: sha256:5ce6c770726918b65b4167ca9a1b2101c37dbc12c640fcc4a5526436526d671e
+- kind: project-relative
+  target: gemini
+  value: .gemini/commands/implementation-plan-create.toml
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  active_owner: ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  content_hash: sha256:571bcc9e3c33a3a31db73f8220257ea595285e9962eb5115d6fd084b8ae8f4a1
 - kind: project-relative
   target: opencode
   value: .agents/skills/caveman
@@ -1467,3 +1500,12 @@ deployments:
   - ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   active_owner: ~/workspace/drowze-skills/agents/pup/usage-metering.agent.md
   content_hash: sha256:6c0c6b452a5a17f6275da909fc4e8dca72e3553417717f1274218eaf7c6aec67
+- kind: project-relative
+  target: opencode
+  value: .config/opencode/commands/implementation-plan-create.md
+  runtime: null
+  scope: user
+  owners:
+  - ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  active_owner: ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
+  content_hash: sha256:335966c32bbb4a76480f1a0003cc52a0459c1d1e357b00c64622726e20fe20ef

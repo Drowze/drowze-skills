@@ -19,6 +19,7 @@ curl -s "https://raw.githubusercontent.com/agynio/gh-pr-review/$revision/SKILL.m
 set -l local_deps "$(begin
   find ~/workspace/drowze-skills/agents/ -type f -name '*.agent.md'
   find ~/workspace/drowze-skills/skills/ -type f -name 'SKILL.md' -exec dirname {} \;
+  find ~/workspace/drowze-skills/prompts/ -type f -name '*.md'
 end | string replace "$HOME" '~' | string join ',')"
 
 LOCAL_DEPS="$local_deps" yq -i '.dependencies.apm |= (strenv(LOCAL_DEPS) | split(",")) + map(select((type != "!!str") or (startswith("~/") | not)))' apm.yml
