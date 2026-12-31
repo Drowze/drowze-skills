@@ -14,6 +14,7 @@ dependencies:
     - ~/workspace/drowze-skills/agents/pup/logs.agent.md
     - ~/workspace/drowze-skills/skills/ticket-scope-review
     - ~/workspace/drowze-skills/skills/gh-pr-review
+    - ~/workspace/drowze-skills/prompts/implementation-plan-execute.prompt.md
     - ~/workspace/drowze-skills/prompts/implementation-plan-create.prompt.md
     - git: DataDog/pup
       path: skills
